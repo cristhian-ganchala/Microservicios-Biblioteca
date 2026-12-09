@@ -1,0 +1,6 @@
+CREATE DATABASE dbauth;
+CREATE DATABASE dbusers;
+CREATE DATABASE dborders;
+CREATE DATABASE dbcatalogs;
+CREATE DATABASE dbloans;
+CREATE DATABASE dbmembers;
