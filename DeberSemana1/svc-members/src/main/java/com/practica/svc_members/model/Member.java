@@ -12,18 +12,18 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "miembros")
-public class Miembro {
+@Table(name = "members")
+public class Member {
 
     @Id
     private String id;
 
-    private String nombre;
+    private String name;
 
     @Column(unique = true, nullable = false)
     private String email;
 
-    private String tipoMiembro;
-    private String fechaRegistro;
-    private Integer prestamosActivos;
+    private String memberType;
+    private String registrationDate;
+    private Integer activeLoans;
 }

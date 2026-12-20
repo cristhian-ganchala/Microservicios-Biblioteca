@@ -11,16 +11,16 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "prestamos")
-public class Prestamo {
+@Table(name = "loans")
+public class Loan {
 
     @Id
     private String id;
 
     private String isbn;
-    private String miembroId;
-    private String fechaPrestamo;
-    private String fechaDevolucionEstimada;
-    private String fechaDevolucionReal;
-    private String estado;
+    private String memberId;
+    private String loanDate;
+    private String expectedReturnDate;
+    private String actualReturnDate;
+    private String status;
 }

@@ -11,17 +11,17 @@ import lombok.NoArgsConstructor;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
-@Table(name = "libros")
-public class Libro {
+@Table(name = "books")
+public class Book {
 
     @Id
     private String isbn;
 
-    private String titulo;
-    private String autor;
-    private String genero;
-    private Integer anioPublicacion;
-    private Boolean disponible;
-    private Integer copiasTotales;
-    private Integer copiasDisponibles;
+    private String title;
+    private String author;
+    private String genre;
+    private Integer publicationYear;
+    private Boolean available;
+    private Integer totalCopies;
+    private Integer availableCopies;
 }

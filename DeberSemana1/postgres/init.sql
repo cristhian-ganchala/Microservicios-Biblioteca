@@ -1,3 +1,0 @@
-CREATE DATABASE dbcatalogs;
-CREATE DATABASE dbloans;
-CREATE DATABASE dbmembers;
